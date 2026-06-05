@@ -1,3 +1,4 @@
+// Codex tests cover attempt diagnostics plugin behavior.
 import { describe, expect, it } from "vitest";
 import {
   buildCodexDiagnosticToolDefinitions,
